@@ -1,4 +1,4 @@
-# Shoma Yato (Synonym)
+# Synonym
 
 **LLM & Deep Learning Researcher · AI Developer**
 
