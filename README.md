@@ -21,6 +21,7 @@ My research examines how large language models acquire knowledge during continue
 
 - [Waifu-GAN-Flow](https://github.com/Mainlst/waifu-gan-flow) — ONNX-based image generation and latent-space animation toolkit.
 - [VALL-E-X Japanese voice app](https://github.com/Mainlst/valle-x-jp-voice-cloner) — Japanese speech synthesis interface and deployment.
+- [Smooth Scroll Acceleration](https://github.com/Mainlst/Smooth-Scroll-Acceleration-for-Window11-in-all-apps) — Windows utility I use daily, extending an open-source momentum-scrolling tool with a settings GUI, localization, and per-app profiles.
 - [Compact AVIF/HEIF Compressor](https://github.com/Mainlst/compact-avif-heif-compressor) — Local desktop image-processing utility with GPU acceleration and Windows releases.
 
 ## Research interests
